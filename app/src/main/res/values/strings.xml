@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">MedicApp</string>
+    <string name="splash_smart_label">Смартлаб+</string>
+    <string name="smartlab_text">Смартлаб</string>
+    <string name="onboard_title_1">Анализы</string>
+    <string name="onboard_title_2">Уведомления</string>
+    <string name="onboard_title_3">Мониторинг</string>
+    <string name="skip">Пропустить</string>
+    <string name="next">Далее</string>
+    <string name="start">Завершить</string>
+    <string name="login">Вход</string>
+    <string name="register">Регистрация</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+</resources>

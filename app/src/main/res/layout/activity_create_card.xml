@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center"
+    android:background="@drawable/gradient_onboard1">
+
+    <ImageView
+        android:id="@+id/ivCardIcon"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/ic_medical_card" />
+
+    <EditText
+        android:id="@+id/etFullName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ФИО"
+        android:layout_marginTop="24dp" />
+
+    <EditText
+        android:id="@+id/etBirthDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Дата рождения"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/etPolicyNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Номер полиса"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/btnCreateCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Создать карту"
+        android:enabled="false"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>

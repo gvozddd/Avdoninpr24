@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="grad_start_blue">#A1CAFF</color>
+    <color name="grad_center_blue">#4D9CFF</color>
+    <color name="grad_end_blue">#A1CAFF</color>
+    <color name="grad_start_teal">#74C8E4</color>
+    <color name="grad_center_teal">#73D5BC</color>
+    <color name="grad_end_teal">#74C8E4</color>
+    <color name="grad_start_purple">#6269F0</color>
+    <color name="grad_center_purple">#3740F5</color>
+    <color name="grad_end_purple">#2254F5</color>
+</resources>
